@@ -1,0 +1,2 @@
+tx_id	tx_biotype	tx_seq_start	tx_seq_end	tx_cds_seq_start	tx_cds_seq_end	gene_id	tx_support_level	tx_id_version	gc_content	tx_external_name	tx_is_canonical	tx_name	gene_name
+ENST00000284523	protein_coding	228006998	228061271	228007129	228059465	ENSG00000154342	1	ENST00000284523.2	66.8224299065421	WNT3A-201	1	ENST00000284523	WNT3A
